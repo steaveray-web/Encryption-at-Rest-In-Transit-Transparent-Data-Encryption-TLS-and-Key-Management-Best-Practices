@@ -347,11 +347,17 @@ Improves anomaly detection and threat visibility.
 
 ## Official Standards & Documentation
 
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- [OWASP Transport Layer Protection](https://owasp.org/www-project-cheat-sheets/cheatsheets/Transport_Layer_Protection_Cheat_Sheet.html)
-- [Cloud Security Alliance](https://cloudsecurityalliance.org/)
-- [Mozilla TLS Best Practices](https://wiki.mozilla.org/Security/Server_Side_TLS)
-- [CISA Cybersecurity Resources](https://www.cisa.gov/cybersecurity)
+[Deep Dive into Transparent Data Encryption (TDE)](https://ext-6950065.livejournal.com/4686.html)
+* [Security Strategy and Data Protection](https://substack.com/?utm_content=island-substack-logo)
+* [The Evolution of TLS and Network Security](https://techblog.writestellar.com/rcxMv2h)
+* [Zero Trust Architecture and Cloud Encryption](https://steaveray.veeblog.com/post/69f1c2695a5d0853cbc6119d)
+* [Balancing Performance and Data Encryption](https://differ.blog/p/encryption-at-rest-in-transit-transparent-data-encryption-tls-and-986d01)
+* [Securing APIs and Databases with TLS](https://dev.to/steave_ray/encryption-at-rest-in-transit-transparent-data-encryption-tls-and-key-management-best-practices-5d3i)
+* [Enterprise Security Whitepaper on Encryption](https://www.scribd.com/document/1032750889/Encryption-at-Rest-in-Transit-Transparent-Data-Encryption-TLS-and-Key-Management-Best-Practices)
+* [Visual Guide to Cryptographic Key Management](https://www.slideshare.net/slideshow/comprehensive-guide-to-encryption-at-rest-and-in-transit-for-enterprise-security/287263401)
+* [Compliance and Regulatory Standards Guide](https://issuu.com/techdust/docs/encryption_at_rest_in-transit_transparent_data_)
+* [Advanced Key Lifecycle and HSM Management](https://techdiary.lykhari.com/encryption-at-rest-in-transit-transparent-data-encryption-tls-and-key-management-best-practices)
+* [Future Trends in Enterprise Encryption](https://techdiary.usite.pro/publ/trends_new_products/encryption_at_rest_in_transit_transparent_data_encryption_tls_and_key_management_best_practices/1-1-0-9)
 
 ---
 
